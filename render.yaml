@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: hl-proxy
+    runtime: node
+    buildCommand: echo ok
+    startCommand: node index.js
